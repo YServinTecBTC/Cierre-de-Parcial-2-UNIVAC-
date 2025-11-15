@@ -1,0 +1,92 @@
+body{
+    background-color: #ffffff;
+    color: white;
+    font-family: monospace;
+    margin: 0;
+}
+
+#contenedor{
+    height: 100vh;
+    overflow: hidden;
+    width: 100%;
+}
+
+.header-1{ 
+    align-items: center;
+    background: #764ba2;
+    display: flex;
+    flex-direction: column;
+    float: left;
+    height: 200px;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.section-2{ 
+    align-items: center;
+    background-color: #E44D26;
+    display: flex;
+    float: left;
+    height: 400px;
+    justify-content: center;
+    width: 33.3%;
+}
+
+.section-3{ 
+    align-items: center;
+    background-color: #264DE4;
+    display: flex;
+    float: left;
+    height: 400px;
+    justify-content: center;
+    width: 33.3%;
+}
+
+.section-4{ 
+    align-items: center;
+    background-color: #F7DF1E;
+    display: flex;
+    float: left;
+    height: 400px;
+    justify-content: center;
+    width: 33.3%;
+}
+
+.aside-5{ 
+    background-color: #2d2d2d;
+    box-sizing: border-box;
+    float: left;
+    height: 200px;
+    padding: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.tecnologia-card {
+    padding: 30px;
+    text-align: center;
+}
+
+.caracteristicas {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.botones{
+    height: 80px;
+    margin-top: 15px;
+    width: 80px;
+}
+
+.botones:hover {
+    transform: scale(1.2);
+}
